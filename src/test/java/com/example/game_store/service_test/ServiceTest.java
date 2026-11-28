@@ -1,22 +1,18 @@
-package com.example.cdpr_game_store.service_test;
+package com.example.game_store.service_test;
 
-import com.example.cdpr_game_store.entity.VideoGame;
-import com.example.cdpr_game_store.repository.GenreRepository;
-import com.example.cdpr_game_store.repository.VideoGameRepository;
-import com.example.cdpr_game_store.service.GenreService;
-import com.example.cdpr_game_store.service.VideoGameService;
+import com.example.game_store.entity.VideoGame;
+import com.example.game_store.repository.VideoGameRepository;
+import com.example.game_store.service.VideoGameService;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;
 import org.springframework.boot.jdbc.test.autoconfigure.AutoConfigureTestDatabase;
 import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
-import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.testcontainers.containers.PostgreSQLContainer;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;

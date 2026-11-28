@@ -1,4 +1,4 @@
-package com.example.cdpr_game_store.security;
+package com.example.game_store.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

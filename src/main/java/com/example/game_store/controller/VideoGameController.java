@@ -1,7 +1,7 @@
-package com.example.cdpr_game_store.controller;
+package com.example.game_store.controller;
 
-import com.example.cdpr_game_store.entity.VideoGame;
-import com.example.cdpr_game_store.service.VideoGameService;
+import com.example.game_store.entity.VideoGame;
+import com.example.game_store.service.VideoGameService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

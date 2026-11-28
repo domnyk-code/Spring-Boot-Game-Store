@@ -1,7 +1,7 @@
-package com.example.cdpr_game_store.service;
+package com.example.game_store.service;
 
-import com.example.cdpr_game_store.entity.Genre;
-import com.example.cdpr_game_store.repository.GenreRepository;
+import com.example.game_store.entity.Genre;
+import com.example.game_store.repository.GenreRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

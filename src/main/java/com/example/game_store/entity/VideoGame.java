@@ -1,4 +1,4 @@
-package com.example.cdpr_game_store.entity;
+package com.example.game_store.entity;
 
 import jakarta.persistence.*;
 

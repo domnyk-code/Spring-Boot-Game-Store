@@ -10,7 +10,7 @@
     </parent>
 
     <groupId>com.example</groupId>
-    <artifactId>CDPR_Game_Store</artifactId>
+    <artifactId>Game_Store</artifactId>
     <version>1.0.0</version>
     <name>CDPR_Game_Store</name>
     <description>CDPR_Game_Store</description>

@@ -1,6 +1,6 @@
-package com.example.cdpr_game_store.repository;
+package com.example.game_store.repository;
 
-import com.example.cdpr_game_store.entity.VideoGame;
+import com.example.game_store.entity.VideoGame;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

@@ -1,9 +1,9 @@
-package com.example.cdpr_game_store.repository_test;
+package com.example.game_store.repository_test;
 
-import com.example.cdpr_game_store.entity.Genre;
-import com.example.cdpr_game_store.entity.VideoGame;
-import com.example.cdpr_game_store.repository.GenreRepository;
-import com.example.cdpr_game_store.repository.VideoGameRepository;
+import com.example.game_store.entity.Genre;
+import com.example.game_store.entity.VideoGame;
+import com.example.game_store.repository.GenreRepository;
+import com.example.game_store.repository.VideoGameRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

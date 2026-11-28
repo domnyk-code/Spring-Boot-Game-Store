@@ -18,10 +18,10 @@ Content-Type: application/json
 
 {
   "title": "Hades",
-  "price": 24.99,
+  "price": null,
   "description": "Dungeon crawler",
   "genres": [
-    { "id": 1 }
+    { "id": 0 }
   ]
 }
 
@@ -39,8 +39,7 @@ Content-Type: application/json
   "price": 26.99,
   "description": "Godlike roguelike",
   "genres": [
-    { "id": 1 },
-    { "id": 2 }
+    { "id": 0 }
   ]
 }
 
